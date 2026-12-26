@@ -1,0 +1,38 @@
+{
+  "indicators": [
+    {
+      "as_of": "2026-12-21",
+      "change_pct": 2.7154750625184576,
+      "key": "kospi",
+      "label": "KOSPI",
+      "unit": "pt",
+      "value": 5290.34
+    },
+    {
+      "as_of": "2026-12-21",
+      "change_pct": 1.6427462111069602,
+      "key": "kosdaq",
+      "label": "KOSDAQ",
+      "unit": "pt",
+      "value": 759.19
+    },
+    {
+      "as_of": "2026-12-22",
+      "change_pct": -0.34788765348472417,
+      "key": "usdkrw",
+      "label": "USD/KRW",
+      "unit": "원",
+      "value": 1337.72998046875
+    },
+    {
+      "as_of": "2026-12-21",
+      "change_pct": 0.6550871911447986,
+      "key": "sp500",
+      "label": "S&P 500",
+      "unit": "pt",
+      "value": 7349.16015625
+    }
+  ],
+  "provider": "fdr",
+  "report_date": "2026-12-22"
+}
